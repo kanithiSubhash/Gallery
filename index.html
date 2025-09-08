@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" 
+    href="style.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Gallery</title>
+
+</head>
+<body>
+
+<h1>Image Gallery</h1>
+
+<div class="filter-button">
+  <button onclick="filterImage('all')">All</button>
+  <button onclick="filterImage('nature')">Nature</button>
+  <button onclick="filterImage('city')">City</button>
+  <button onclick="filterImage('ocean')">Ocean</button>
+  <button onclick="filterImage('animal')">Animal</button>
+  <button onclick="filterImage('birds')">Birds</button>
+  <button onclick="filterImage('traffic')">Traffic</button>
+</div>
+
+<div class="gallery" id="gallery">
+  <div class="image" data-category="nature">
+    <img src="http://s1.picswalls.com/wallpapers/2016/03/29/beautiful-nature-high-definition_042323787_304.jpg" alt="Nature" onclick="openLightbox(this)">
+  </div>
+    <div class="image" data-category="city">
+    <img src="https://thumbs.dreamstime.com/b/lincoln-handing-copy-gettysburg-address-to-modern-day-man-abraham-lincoln-sculpture-99557221.jpg" alt="City" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="city">
+    <img src="https://images.lifestyleasia.com/wp-content/uploads/sites/3/2022/08/31155736/GENERIC_Yongkang_Street_Taipei_Taiwan_873acbcff0-scaled.jpg" alt="City" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="nature">
+    <img src="https://wallpapercave.com/wp/XnRmqt5.jpg" alt="Forest" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="city">
+    <img src="https://images6.alphacoders.com/372/372952.jpg" alt="Skyscraper" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="nature">
+    <img src="https://images7.alphacoders.com/457/457015.jpg" alt="Mountains" onclick="openLightbox(this)">
+  </div>
+
+  <div class="image" data-category="ocean">
+    <img src="https://oceanvodka.com/uploads/2019/04/HP-Hero-Header@2x-1024x570.jpg" alt="Ocean" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="traffic">
+    <img src="https://images.ctfassets.net/cnu0m8re1exe/3yCcor5fSflqdyKfZCtPnP/e29ddf70f93ab9bbfc45a690964ce554/traffic.jpg" alt="Traffic" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="animal">
+    <img src="https://t4.ftcdn.net/jpg/05/06/97/33/360_F_506973329_NCSJOKETJUZjIW8udBA5LWfZ9vep4kV1.jpg" alt="animal" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="animal">
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/054/643/984/small/leopard-resting-on-rock-with-reflection-in-water-photo.jpg" alt="animal" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="ocean">
+    <img src="https://cdn.pixabay.com/photo/2016/10/18/21/22/beach-1751455_1280.jpg" alt="Ocean" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="birds">
+    <img src="https://aanganresortranthambore.com/wp-content/uploads/2022/09/Bird-sanctuary-Rajasthan-1200x600.jpg" alt="Birds" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="birds">
+    <img src="https://w0.peakpx.com/wallpaper/602/538/HD-wallpaper-kingfisher-family-birds-water-tree-paint.jpg" alt="Birds" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="birds">
+    <img src="https://thumbs.dreamstime.com/b/group-green-parrots-peacocks-ranthambore-national-park-greenparrots-some-flight-region-rajasthan-northern-india-41550373.jpg" alt="Birds" onclick="openLightbox(this)">
+  </div>
+  <div class="image" data-category="traffic">
+    <img src="https://media.istockphoto.com/id/840002684/photo/santa-monica-traffic-clifornia.jpg?s=612x612&w=0&k=20&c=Jhg97VDNpwCDsMXrdIm-Ml6wZIZQPvPcj9Kl1Wr2lXM=" alt="Traffic" onclick="openLightbox(this)">
+  </div>
+   
+</div>
+
+<div class="lightbox" id="lightbox">
+  <button class="close" onclick="closeLightbox()">&times;</button>
+  <button class="prev" onclick="changeImage(-1)">&#10094;</button>
+  <img id="lightbox-img" src="" alt="Large View">
+  <button class="next" onclick="changeImage(1)">&#10095;</button>
+</div>
+
+
+ <script src="script.js"></script>
+</body>
+</html>
